@@ -1,22 +1,6 @@
-//import java.util.Scanner;
-//
-//public class Patterns{
-//    public static void main(String[] args) {
-//        Scanner sc=new Scanner(System.in);
-//        int n = sc.nextInt();
-//        int sum =0;
-//        for(int i =0;i<=n;i++){
-//            sum=sum+i;
-//        }
-//        System.out.println(sum);
-//    }
-//}
-
-
-
 //#Solid rectangle
 import java.util.*;
-/*public class Patterns {
+class solid_rectangle{
 
     public static void main(String[] args) {
         int n=4;
@@ -29,13 +13,13 @@ import java.util.*;
             System.out.println();
         }
     }
-}*/
+}
 
 
 
 //Hollow rectangle
 
-/*public class Patterns {
+class hollow_rectangle{
 
     public static void main(String[] args) {
         int n=4;
@@ -50,12 +34,12 @@ import java.util.*;
             }System.out.println();
         }
     }
-}*/
+}
 
 
 //Half Pyramid
 
-/*public class Patterns {
+class half_pyr {
 
     public static void main(String[] args) {
         int n = 5;
@@ -65,10 +49,10 @@ import java.util.*;
             }System.out.println();
         }
     }
-}*/
+}
 
 //reverse half pyramid
-/*public class Patterns {
+class reverse_half_pyr{
 
     public static void main(String[] args) {
         int n = 5;
@@ -79,11 +63,10 @@ import java.util.*;
         }
     }
 }
-*/
 
 
 //Inverted half pyramid(180 degree rotated)
-/*public class Patterns {
+class inverted_half_pyr {
 
         public static void main(String[] args) {
             int n=5;
@@ -98,9 +81,10 @@ import java.util.*;
             }
         }
 }
-*/
 
-public class Patterns {
+//Half triangle with numbers
+
+class half_triangle_with_num{
 
     public static void main(String[] args) {
         int n = 5;
@@ -108,6 +92,38 @@ public class Patterns {
             for(int j=1;j<=i;j++){
                 System.out.print(j+" ");
             }System.out.println();
+        }
+    }
+}
+
+
+//Inverted haf triangle with num
+
+class inverted_triangle_with_num {
+
+    public static void main(String[] args) {
+        int n =5;
+        for(int i =1;i<=n;i++){
+            for(int j =1 ;j<=n-i+1;j++){
+                System.out.print(j);
+            }
+            System.out.println();
+        }
+    }
+}
+
+//Floyd's triangle
+
+class floyd{
+    public static void main(String[] args) {
+        int n=5;
+        int num=1;
+        for(int i = 1 ;i<=n;i++){
+            for(int j =1 ;j<=i;j++){
+                System.out.print(num+" ");
+                num++;
+            }
+            System.out.println();
         }
     }
 }
