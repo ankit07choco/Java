@@ -1,5 +1,4 @@
 //#Solid rectangle
-import java.util.*;
 class solid_rectangle{
 
     public static void main(String[] args) {
