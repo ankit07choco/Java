@@ -139,3 +139,44 @@ class power{
         sc.close();
     }
 }
+//Write a function that calculates the Greatest Common Divisor of 2 numbers. (BONUS)
+class GCD{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter two numbers");
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        while(b!=0){
+            int temp =b;
+            b=a%b;
+            a=temp;
+
+        }
+        System.out.println("GCD="+a);
+
+    }
+}
+/*Write a program to print Fibonacci series of n terms where n is input by user :
+0 1 1 2 3 5 8 13 21 ..... 
+In the Fibonacci series, a number is the sum of the previous 2 numbers that came before it.
+(BONUS)
+ */
+
+class Fibonacci {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter number of terms: ");
+        int n = sc.nextInt();
+
+        int a = 0, b = 1;
+
+        for (int i = 1; i <= n; i++) {
+            System.out.print(a + " ");
+
+            int c = a + b;
+            a = b;
+            b = c;
+        }
+    }
+}
