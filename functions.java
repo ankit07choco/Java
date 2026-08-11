@@ -153,6 +153,7 @@ class GCD{
 
         }
         System.out.println("GCD="+a);
+        sc.close();
 
     }
 }
@@ -178,5 +179,30 @@ class Fibonacci {
             a = b;
             b = c;
         }
+        sc.close();
+    }
+}
+//Factorial
+
+class Factorial{
+    public static void printFactorial(int n){
+        if(n<0){
+            System.out.println("Invalid input");
+            return;
+        }
+        int Factorial=1;
+        for(int i=1;i<=n;i++){
+            Factorial=Factorial*i;
+        }
+        System.out.println(Factorial);
+        return;
+    }
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a number:");
+        int n =sc.nextInt();
+        System.out.println("The factorial is:");
+
+        printFactorial(n);
     }
 }
