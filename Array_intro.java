@@ -44,7 +44,7 @@ class twoDarray{
                 if(numbers[i][j]==x){
                     System.out.println(x+"found at index:"+i+" "+j+" ");
                 }
-            }
+            }sc.close();
         }
     }
 }
