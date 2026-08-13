@@ -1,0 +1,50 @@
+import java.util.Scanner;
+
+class search{
+    public static void main(String[] args){
+        Scanner sc =new Scanner(System.in);
+        System.out.println("Enter the length of list");
+        int n=sc.nextInt();
+        int numbers[]=new int[n];
+        for(int i=0;i<n;i++){
+            numbers[i]=sc.nextInt();
+        }
+
+        int x=sc.nextInt();
+
+        for(int i=0;i<numbers.length;i++){
+            if(numbers[i]==x){
+                System.out.println(x+" Found at index no.:"+i);
+            }
+            sc.close();
+        }
+
+
+    }
+}
+class twoDarray{
+    public static void main(String[] args) {
+        
+        Scanner sc =new Scanner(System.in);
+        System.out.println("Input number of rows:");
+        int rows=sc.nextInt();
+        System.out.println("Input number of coloumns:");
+        int cols=sc.nextInt();
+        int [][] numbers=new int [rows][cols];
+        for (int i=0;i<rows;i++){
+            for (int j =0;j<cols;j++){
+                numbers[i][j]=sc.nextInt();
+            }
+        }
+        System.out.println("Input the number to find:");
+        int x=sc.nextInt();
+
+        for(int i=0;i<rows;i++){
+            for(int j=0;j<cols;j++){
+                if(numbers[i][j]==x){
+                    System.out.println(x+"found at index:"+i+" "+j+" ");
+                }
+            }
+        }
+    }
+}

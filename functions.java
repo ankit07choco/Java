@@ -204,5 +204,6 @@ class Factorial{
         System.out.println("The factorial is:");
 
         printFactorial(n);
+        sc.close();
     }
 }
