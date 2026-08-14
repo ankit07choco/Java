@@ -48,3 +48,31 @@ class twoDarray{
         }
     }
 }
+//Compare the triplets
+class triplets{
+    public static void main(String[] args) {
+        Scanner sc =new Scanner(System.in);
+        int arr=3;
+        int a[]=new int[arr];
+        int b[]=new int[arr];
+        int Alice_score=0;
+        int Bob_score=0;
+        for(int i=0;i<arr;i++){
+            a[i]=sc.nextInt();
+        }
+        for(int i=0;i<arr;i++){
+            b[i]=sc.nextInt();
+        }
+
+        for(int i=0;i<arr;i++){
+            if(a[i]>b[i]){
+                Alice_score+=1;
+            }
+            else if (a[i]<b[i]) {
+                Bob_score+=1;
+                
+            }
+        }
+        System.out.println(Alice_score+" "+Bob_score);
+    }
+}
