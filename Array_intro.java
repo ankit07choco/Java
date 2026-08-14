@@ -92,5 +92,30 @@ class long_sum{
         for(int i=0;i<n;i++){
             sum+=arr[i];
         }System.out.println(sum);
+        sc.close();
+    }
+}
+//Diagonal difference
+class Diagonal_diff{
+    public static void main(String[] args) {
+        Scanner sc =new Scanner(System.in);
+        System.out.println("Enter the array size nxn:");
+        int n =sc.nextInt();
+        int arr[][]=new int[n][n];
+
+        for(int i=0;i<n;i++){
+            for(int j =0;j<n;j++){
+                arr[i][j]=sc.nextInt();
+            }
+        }
+        int primaryDiagonal=0;
+        int secondaryDiagonal =0;
+
+        for(int i=0;i<n;i++){
+            primaryDiagonal+=arr[i][i];
+            secondaryDiagonal=arr[i][n-1-i];
+        }
+        System.out.println(Math.abs(primaryDiagonal-secondaryDiagonal));
+        sc.close();
     }
 }
