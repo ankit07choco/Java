@@ -74,5 +74,23 @@ class triplets{
             }
         }
         System.out.println(Alice_score+" "+Bob_score);
+        sc.close();
+    }
+}
+
+//A very big sum
+class long_sum{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n = sc.nextInt();
+        long[] arr =new long[n];
+        long sum =0;
+
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextLong();
+        }
+        for(int i=0;i<n;i++){
+            sum+=arr[i];
+        }System.out.println(sum);
     }
 }
