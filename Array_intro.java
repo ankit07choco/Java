@@ -119,3 +119,34 @@ class Diagonal_diff{
         sc.close();
     }
 }
+//Given an array of integers, calculate the ratios of its elements that are Positives, Negatives, and Zeros. Print the decimal value of each fraction on a new line with 6 places after the decimal.
+
+class plusMinus{
+    public static void main(String[] args) {
+        Scanner sc =new Scanner(System.in);
+        System.out.println("Enter the size of the array");
+        int n =sc.nextInt();
+        int[] arr=new int[n];
+        int Positives=0;
+        int Negatives=0;
+        int Zeros=0;
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+        }
+        for(int i=0;i<n;i++){
+            if(arr[i]>0){
+                Positives+=1;
+            }
+            else if(arr[i]<0){
+                Negatives+=1;
+            }
+            else{
+                Zeros+=1;
+            }
+        }
+        int total=Positives+Negatives+Zeros;
+        System.out.printf(".%6f%n",(double)Positives/total);
+        System.out.printf(".%6f%n",(double)Negatives/total);
+        System.out.printf(".%6f%n",(double)Zeros/total);
+    }
+}
