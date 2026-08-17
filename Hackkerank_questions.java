@@ -149,3 +149,23 @@ class candles{
         sc.close();
     }
 }
+//Grading_students
+class Grading_students{
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n =sc.nextInt();
+        for(int i=0;i<n;i++){
+            int original_grade=sc.nextInt();
+
+            if(original_grade>=38 && original_grade%5>2){
+                int final_grade=original_grade+(5-(original_grade%5));
+                System.out.println(final_grade);
+            }
+            else{
+                System.out.println(original_grade);
+            }
+            
+        }
+        sc.close();
+    }
+}

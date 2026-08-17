@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 
 /**
- * Strings
+Reverse the Strings
  */
 class Strings_reverse {
     public static void main(String[] args){
