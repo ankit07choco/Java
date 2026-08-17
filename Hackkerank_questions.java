@@ -126,3 +126,26 @@ class minMaxSum{
         sc.close();
     }
 }
+//Birthday Cake Candles
+class candles{
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        int maxCandle=0;
+        int count=0;
+        for(int i=0;i<n;i++){
+            int height=sc.nextInt();
+            if(height>maxCandle){
+                maxCandle=height;
+                count=1;
+            }
+            else if(height==maxCandle){
+                count++;
+            }
+        
+        }
+        System.out.println(count);
+        sc.close();
+    }
+}
