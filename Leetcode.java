@@ -57,6 +57,7 @@ class num_less_than_curr_num {
         for (int x : result) {
             System.out.print(x + " ");
         }
+        sc.close();
     }
 }
 //two sum
@@ -73,6 +74,18 @@ class two_sum {
         }
         return new int[]{};
     }
+    public static void main(String[] args) {
+    two_sum ts = new two_sum();
+    int[] res = ts.twoSum(new int[]{2,7,11,15}, 9);
+    System.out.println(Arrays.toString(res)); // Expected: [0,1]
+
+    res = ts.twoSum(new int[]{3,2,4}, 6);
+    System.out.println(Arrays.toString(res)); // Expected: [1,2]
+
+    res = ts.twoSum(new int[]{3,3}, 6);
+    System.out.println(Arrays.toString(res)); // Expected: [0,1]
+    }
+
 }
 //70. Climbing Stairs
 class climbing_stairs {
@@ -89,6 +102,13 @@ class climbing_stairs {
         }
         return prev1;
     }
+    public static void main(String[] args) {
+    climbing_stairs cs = new climbing_stairs();
+    System.out.println(cs.climbStairs(2)); // Expected: 2
+    System.out.println(cs.climbStairs(3)); // Expected: 3
+    System.out.println(cs.climbStairs(5)); // Expected: 8
+    }
+
 }
 //509. Fibonacci Number
 class Fibonacci {
@@ -107,6 +127,14 @@ class Fibonacci {
         }
         return current;
     }
+    public static void main(String[] args) {
+    Fibonacci f = new Fibonacci();
+    System.out.println(f.fib(0)); // Expected: 0
+    System.out.println(f.fib(1)); // Expected: 1
+    System.out.println(f.fib(5)); // Expected: 5
+    System.out.println(f.fib(10)); // Expected: 55
+    }
+
 }
 //Integer Palindrome check
 class Int_Palindrome {
@@ -119,9 +147,17 @@ class Int_Palindrome {
 
         return str.equals(reversed);
     }
+    public static void main(String[] args) {
+    Int_Palindrome ip = new Int_Palindrome();
+    System.out.println(ip.isPalindrome(121));   // Expected: true
+    System.out.println(ip.isPalindrome(-121));  // Expected: false
+    System.out.println(ip.isPalindrome(10));    // Expected: false
+    System.out.println(ip.isPalindrome(12321)); // Expected: true
+    }
+
 }
 //125.valid Palindrome
-class Solution {
+class valid_palindrome_sentence {
     public boolean isPalindrome(String s) {
         /*String a=s.replaceAll("[^a-zA-Z0-9]","").toLowerCase();
         String reversed=new StringBuilder(a).reverse().toString();
@@ -144,4 +180,12 @@ class Solution {
         }
         return true;
     }
+    public static void main(String[] args) {
+    valid_palindrome_sentence sol = new valid_palindrome_sentence();
+    System.out.println(sol.isPalindrome("A man, a plan, a canal: Panama")); // Expected: true
+    System.out.println(sol.isPalindrome("race a car")); // Expected: false
+    System.out.println(sol.isPalindrome(" ")); // Expected: true
+    System.out.println(sol.isPalindrome("Madam")); // Expected: true
+    }
+
 }
