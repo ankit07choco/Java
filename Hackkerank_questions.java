@@ -96,9 +96,9 @@ class plusMinus{
             }
         }
         int total=Positives+Negatives+Zeros;
-        System.out.printf(".%6f%n",(double)Positives/total);
-        System.out.printf(".%6f%n",(double)Negatives/total);
-        System.out.printf(".%6f%n",(double)Zeros/total);
+        System.out.printf("%.6f%n",(double)Positives/total);
+        System.out.printf("%.6f%n",(double)Negatives/total);
+        System.out.printf("%.6f%n",(double)Zeros/total);
         sc.close();
     }
 }

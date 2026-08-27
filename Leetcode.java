@@ -111,7 +111,7 @@ class climbing_stairs {
 
 }
 //509. Fibonacci Number
-class Fibonacci {
+class Fibonacci_leetcode {
     public int fib(int n) {
         if(n<=1){
             return n;
@@ -128,7 +128,7 @@ class Fibonacci {
         return current;
     }
     public static void main(String[] args) {
-    Fibonacci f = new Fibonacci();
+    Fibonacci_leetcode f = new Fibonacci_leetcode();
     System.out.println(f.fib(0)); // Expected: 0
     System.out.println(f.fib(1)); // Expected: 1
     System.out.println(f.fib(5)); // Expected: 5
