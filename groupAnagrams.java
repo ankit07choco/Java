@@ -8,6 +8,9 @@ class Solution{
         Map<String,List<String>> map=new HashMap<>();
 
         for(String str:strs){
+            if(str == null){
+                continue;
+            }
             char[] charArray=str.toCharArray();
             Arrays.sort(charArray);
             String sortedStr=String.valueOf(charArray);
