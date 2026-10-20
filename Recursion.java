@@ -39,3 +39,32 @@ class OnetoFive{
         printNumb(n);
     }
 }
+class sum_of_n_num{
+    public static void printSum(int i,int n,int sum) {
+        if(i==n){
+            sum+=i;
+            System.out.println(sum);
+            return;
+        }
+        sum+=i;
+        printSum(i+1, n, sum);
+    }
+    public static void main(String[] args) {
+        printSum(0, 10, 0);
+    }
+}
+class fact{
+    public static int calcFactoril(int n) {
+        if(n==1||n==0){
+            return 1;
+        }
+        int fact_nm1=calcFactoril(n-1);
+        int fact_n=n*fact_nm1;
+        return fact_n;
+    }
+    public static void main(String[] args) {
+        int n=10;
+        int ans= calcFactoril(n);
+        System.out.println(ans);
+    }
+}
