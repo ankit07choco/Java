@@ -1,6 +1,7 @@
 import java.util.*;
+
 //27.remove element
-class remove_element_array{
+class RemoveElementArrayLeetCode {
     public int removeElement(int[] nums,int val) {
         int k=0;
         for(int i=0;i<nums.length;i++){
@@ -14,7 +15,7 @@ class remove_element_array{
     public static void main(String[] args) {
         int[] nums = {3, 2, 2, 3};
         int val = 3;
-        remove_element_array s = new remove_element_array();
+        RemoveElementArrayLeetCode s = new RemoveElementArrayLeetCode();
         int k = s.removeElement(nums, val);
 
         System.out.println("New length: " + k);
@@ -157,22 +158,19 @@ class Int_Palindrome {
 
 }
 //125.valid Palindrome
-class valid_palindrome_sentence {
+class ValidPalindromeSentenceLeetcode {
     public boolean isPalindrome(String s) {
-        /*String a=s.replaceAll("[^a-zA-Z0-9]","").toLowerCase();
-        String reversed=new StringBuilder(a).reverse().toString();
-        return a.equals(reversed);
-        */
-        int i=0;
-        int j=s.length()-1;
-        while(i<j){
-            while(i<j && !Character.isLetterOrDigit(s.charAt(i))){
+        int i = 0;
+        int j = s.length() - 1;
+
+        while (i < j) {
+            while (i < j && !Character.isLetterOrDigit(s.charAt(i))) {
                 i++;
             }
-            while(i<j && !Character.isLetterOrDigit(s.charAt(j))){
+            while (i < j && !Character.isLetterOrDigit(s.charAt(j))) {
                 j--;
             }
-            if(Character.toLowerCase(s.charAt(i))!=Character.toLowerCase(s.charAt(j))){
+            if (Character.toLowerCase(s.charAt(i)) != Character.toLowerCase(s.charAt(j))) {
                 return false;
             }
             i++;
@@ -180,12 +178,12 @@ class valid_palindrome_sentence {
         }
         return true;
     }
-    public static void main(String[] args) {
-    valid_palindrome_sentence sol = new valid_palindrome_sentence();
-    System.out.println(sol.isPalindrome("A man, a plan, a canal: Panama")); // Expected: true
-    System.out.println(sol.isPalindrome("race a car")); // Expected: false
-    System.out.println(sol.isPalindrome(" ")); // Expected: true
-    System.out.println(sol.isPalindrome("Madam")); // Expected: true
-    }
 
+    public static void main(String[] args) {
+        ValidPalindromeSentenceLeetcode sol = new ValidPalindromeSentenceLeetcode();
+        System.out.println(sol.isPalindrome("A man, a plan, a canal: Panama")); // Expected: true
+        System.out.println(sol.isPalindrome("race a car")); // Expected: false
+        System.out.println(sol.isPalindrome(" ")); // Expected: true
+        System.out.println(sol.isPalindrome("Madam")); // Expected: true
+    }
 }
